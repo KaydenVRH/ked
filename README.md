@@ -229,7 +229,7 @@ cp target/release/ked ~/.local/bin/        # or: cargo install --path .
 ```
 
 Or grab a prebuilt binary from
-[`ked-binaries/`](../ked-binaries) — static builds for Apple Silicon
+[`binaries/`](binaries) — static builds for Apple Silicon
 macOS, x86_64 Linux, and ARM Linux, with install instructions.
 
 Optional helpers:

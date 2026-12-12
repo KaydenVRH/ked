@@ -1,6 +1,6 @@
-# ked-binaries
+# ked binaries
 
-Prebuilt releases of [ked](../ked), refreshed whenever the editor is
+Prebuilt releases of [ked](..), refreshed whenever the editor is
 rebuilt. One static binary per platform — no runtime dependencies
 beyond the OS (the Linux builds are static musl, so they run on any
 Linux distribution).
@@ -19,7 +19,7 @@ Pick your platform's binary, make it executable, and put it on your
 ### macOS (Apple Silicon)
 
 ```sh
-curl -L -o ked https://github.com/KaydenVRH/Projects/raw/main/ked-binaries/macos-arm64/ked
+curl -L -o ked https://github.com/KaydenVRH/ked/raw/main/binaries/macos-arm64/ked
 chmod +x ked
 mv ked ~/.local/bin/        # or /usr/local/bin/
 ```
@@ -27,7 +27,7 @@ mv ked ~/.local/bin/        # or /usr/local/bin/
 ### Linux (x86_64 — most PCs and servers)
 
 ```sh
-curl -L -o ked https://github.com/KaydenVRH/Projects/raw/main/ked-binaries/linux-x86_64/ked
+curl -L -o ked https://github.com/KaydenVRH/ked/raw/main/binaries/linux-x86_64/ked
 chmod +x ked
 sudo mv ked /usr/local/bin/
 ```
@@ -35,7 +35,7 @@ sudo mv ked /usr/local/bin/
 ### Linux (arm64 — Raspberry Pi 4/5, ARM servers)
 
 ```sh
-curl -L -o ked https://github.com/KaydenVRH/Projects/raw/main/ked-binaries/linux-arm64/ked
+curl -L -o ked https://github.com/KaydenVRH/ked/raw/main/binaries/linux-arm64/ked
 chmod +x ked
 sudo mv ked /usr/local/bin/
 ```
