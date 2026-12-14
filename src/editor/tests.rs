@@ -73,7 +73,7 @@ fn prompt_view_scrolls_to_keep_cursor_visible() {
 #[test]
 fn elide_left_keeps_the_filename_visible() {
     assert_eq!(elide_left("short.rs", 20), "short.rs");
-    let s = "/Users/kayden/programs/projects/ked/src/editor.rs";
+    let s = "/Users/someone/programs/ked/src/editor.rs";
     let out = elide_left(s, 20);
     assert_eq!(col_width(&out), 20);
     assert!(out.starts_with('…'));

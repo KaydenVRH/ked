@@ -697,4 +697,4 @@ incremental.
 
 ## License
 
-Unlicense — public domain.
+Unlicense — public domain (see [UNLICENSE](UNLICENSE)).
